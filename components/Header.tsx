@@ -9,6 +9,7 @@ export default function Header() {
   const navItems = [
     { label: '概要', href: '#concept' },
     { label: 'デモ動画', href: '#videos' },
+    { label: 'プラン説明', href: '#pricing' },
     { label: '問い合わせ', href: '#contact' },
   ]
 

@@ -71,7 +71,7 @@ export default function VideosSection() {
             動画で機能をチェック
           </h2>
           <p className="text-lg text-brown-700 max-w-2xl mx-auto">
-            気になる項目をクリックすると、その動画が再生されます。
+            気になる機能をチェックしてみましょう
           </p>
         </div>
 

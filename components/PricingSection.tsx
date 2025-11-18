@@ -5,10 +5,6 @@ export default function PricingSection() {
     <PageSection id="pricing">
       <div className="mx-auto max-w-5xl px-4 sm:px-8">
         <SectionTitle label="PRICING" title="導入プラン" align="center" />
-        <p className="mb-10 text-center text-sm md:text-base text-brown-600">
-          まずは「試す」前提で始められるように、シンプルな2つのプランをご用意しました。
-          いずれもオンラインコンサルティング（1回あたり2時間）が含まれます。
-        </p>
 
         <div className="grid gap-8 md:grid-cols-2">
           {/* プランA：月2.5万 / コンサル2回 */}

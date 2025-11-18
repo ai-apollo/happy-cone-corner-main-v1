@@ -26,7 +26,7 @@ export default function HeroSection() {
       <div className="relative z-10 mx-auto max-w-6xl px-6 flex flex-col md:flex-row items-center gap-12 md:gap-16">
         {/* 左側：キャラクター画像 */}
         <div className="flex-shrink-0">
-          <div className="relative w-[300px] md:w-[360px] lg:w-[400px]">
+          <div className="relative w-[280px] md:w-[340px] lg:w-[380px]">
             <Image
               src="/character-new.png"
               alt="AIと一緒に仕組みをつくるキャラクター"
@@ -49,16 +49,13 @@ export default function HeroSection() {
             </h1>
             <div className="w-64 md:w-96 lg:w-[500px] h-0.5 bg-brown-700"></div>
           </div>
-          <p className="text-base md:text-lg lg:text-xl text-brown-900 leading-relaxed font-semibold">
-            SNSとAIを掛け合わせることで、これまでにない価値を生み出します。
-          </p>
 
           <div className="pt-2">
             <a
               href="#videos"
               className="inline-flex items-center justify-center rounded-full bg-brown-700 px-8 py-3 text-base md:text-lg font-semibold text-white shadow-[0_8px_16px_rgba(92,70,49,0.3)] hover:bg-brown-800 hover:shadow-[0_12px_24px_rgba(92,70,49,0.4)] hover:-translate-y-1 transition-all duration-300"
             >
-              デモ動画を視聴する
+              仕組み化の流れを見る
             </a>
           </div>
         </div>

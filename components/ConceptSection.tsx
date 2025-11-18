@@ -15,19 +15,7 @@ export default function ConceptSection() {
             "仕組み"が成果を育て続けるステージへ
           </h2>
 
-          <div className="text-lg md:text-xl text-brown-700 leading-relaxed space-y-6">
-            <p>
-              毎日の業務から生まれるメモや数字、反応などをまとめて整理し、<br className="hidden md:block" />
-              あなたのビジネスにあう形で「AI」と「DB」が扱いやすく整えます。
-            </p>
-
-            <p>
-              ムダな手作業が減り、必要なところだけに力を使える<br className="hidden md:block" />
-              "続けやすい成長ステージ"が自然とできあがります。
-            </p>
-          </div>
-
-          <div className="flex items-center justify-center gap-4 pt-8">
+          <div className="flex items-center justify-center gap-4 pt-4">
             <div className="bg-white rounded-2xl p-6 shadow-md">
               <div className="text-4xl font-bold text-brown-700">AI</div>
             </div>
@@ -39,6 +27,18 @@ export default function ConceptSection() {
             <div className="bg-white rounded-2xl p-6 shadow-md">
               <div className="text-4xl font-bold text-brown-700">DB</div>
             </div>
+          </div>
+
+          <div className="text-lg md:text-xl text-brown-700 leading-relaxed space-y-6 pt-4">
+            <p>
+              毎日の業務から生まれるメモや数字、反応などをまとめて整理し、<br className="hidden md:block" />
+              あなたのビジネスにあう形で「AI」と「DB」が扱いやすく整えます。
+            </p>
+
+            <p>
+              ムダな手作業が減り、必要なところだけに力を使える<br className="hidden md:block" />
+              "続けやすい成長ステージ"が自然とできあがります。
+            </p>
           </div>
         </div>
       </div>

@@ -1,61 +1,38 @@
 export default function FinalCTASection() {
-  const actions = [
-    {
-      icon: '📅',
-      title: '無料オリエン',
-      description: '30分の無料相談で、あなたのビジネスに最適なAI活用法をご提案します。',
-      button: '今すぐ予約',
-      buttonStyle: 'bg-brown-700 text-beige-50 hover:bg-brown-800',
-    },
-    {
-      icon: '🎥',
-      title: 'デモを視聴',
-      description: '実際の流れを確認する',
-      button: 'デモを見る',
-      buttonStyle: 'bg-brown-600 text-beige-50 hover:bg-brown-700',
-    },
-    {
-      icon: '👥',
-      title: 'コミュニティ参加',
-      description: '他のユーザーと情報交換したり、最新情報をキャッチできます。',
-      button: '参加する',
-      buttonStyle: 'bg-brown-500 text-beige-50 hover:bg-brown-600',
-    },
-  ]
-
   return (
-    <section id="contact" className="py-20 px-6 bg-gradient-to-b from-beige-100 to-beige-50">
-      <div className="max-w-container mx-auto">
-        <div className="text-center mb-16 space-y-4">
-          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-brown-900">
-            次の一歩を、<br className="md:hidden" />
-            ここから始めませんか
-          </h2>
-          <p className="text-lg text-brown-700 max-w-2xl mx-auto">
-            あなたに合った方法で、AI²の世界に飛び込んでみましょう。
-          </p>
-        </div>
+    <section id="contact" className="relative py-20 px-6 bg-gradient-to-b from-beige-100 to-beige-50 overflow-hidden">
+      {/* 背景の装飾的な円 */}
+      <div className="absolute top-10 left-10 w-32 h-32 bg-brown-200/20 rounded-full blur-3xl animate-pulse"></div>
+      <div className="absolute bottom-10 right-10 w-40 h-40 bg-brown-300/20 rounded-full blur-3xl animate-pulse" style={{animationDelay: '1s'}}></div>
+      <div className="absolute top-1/2 left-1/4 w-24 h-24 bg-beige-300/30 rounded-full blur-2xl animate-pulse" style={{animationDelay: '2s'}}></div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-          {actions.map((action, index) => (
-            <div
-              key={index}
-              className="bg-white rounded-2xl p-8 shadow-lg border border-beige-200 hover:shadow-xl transition-shadow"
+      <div className="max-w-container mx-auto relative z-10">
+        <div className="text-center space-y-8 max-w-3xl mx-auto">
+          <div className="inline-block">
+            <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-brown-900 relative">
+              次のステップをご希望の方へ
+              {/* 下線アニメーション */}
+              <div className="absolute -bottom-2 left-0 right-0 h-1 bg-gradient-to-r from-brown-200 via-brown-300 to-brown-200 rounded-full animate-pulse"></div>
+            </h2>
+          </div>
+
+          <p className="text-lg md:text-xl text-brown-700 leading-relaxed">
+            あなたの状況に合わせて、<br className="hidden md:block" />
+            どの仕組み化から着手すべきか、最短ルートをご案内します。
+          </p>
+
+          <div className="pt-8">
+            <p className="text-xl md:text-2xl font-bold text-brown-900 mb-4">
+              メール相談はコチラ
+            </p>
+            <a
+              href="mailto:support@aischool-idea.com"
+              className="inline-flex items-center gap-3 text-brown-700 hover:text-brown-900 transition-all duration-300 font-medium group"
             >
-              <div className="text-6xl mb-6 text-center">{action.icon}</div>
-              <h3 className="text-2xl font-bold text-brown-900 mb-4 text-center">
-                {action.title}
-              </h3>
-              <p className="text-brown-700 mb-6 text-center leading-relaxed">
-                {action.description}
-              </p>
-              <button
-                className={`w-full py-3 rounded-lg font-medium transition-colors ${action.buttonStyle}`}
-              >
-                {action.button}
-              </button>
-            </div>
-          ))}
+              <span className="text-3xl md:text-4xl font-black inline-block animate-[slide_1.5s_ease-in-out_infinite] group-hover:translate-x-4">→</span>
+              <span className="text-xl md:text-2xl lg:text-3xl underline underline-offset-4">support@aischool-idea.com</span>
+            </a>
+          </div>
         </div>
       </div>
     </section>

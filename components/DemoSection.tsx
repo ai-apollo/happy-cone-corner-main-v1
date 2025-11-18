@@ -11,9 +11,9 @@ export default function DemoSection() {
         {/* Title Section */}
         <header className="text-center mb-12 sm:mb-16">
           <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-slate-900 mb-4">
-            AI × 仕組み化で、あなたの "面倒" を自然に手放しませんか？
+            AI ×「　」× DB の仕組み化で、あなたの "面倒" を自然に手放しませんか？
           </h2>
-          <p className="text-base sm:text-lg text-brown-900 leading-relaxed font-semibold">
+          <p className="text-base sm:text-lg text-gray-900 leading-relaxed font-bold">
             タスク管理・データベース作成・データの分析や評価など、<br className="hidden sm:inline" />
             多くの「もう少し楽になれば」という作業が、AI×DBで自然に仕組み化されていきます。
           </p>
@@ -23,7 +23,7 @@ export default function DemoSection() {
         <div className="flex flex-col items-center gap-8 sm:gap-10 lg:flex-row lg:items-stretch lg:justify-between">
           {/* Card 1 */}
           <div className="w-full max-w-md rounded-3xl bg-white/95 shadow-[0_18px_45px_rgba(15,23,42,0.12)] px-8 py-10">
-            <h3 className="text-xl font-semibold text-slate-900 mb-3">
+            <h3 className="text-xl font-semibold text-slate-900 mb-3 text-center">
               活用したいデータを「貼る」だけ
             </h3>
           </div>
