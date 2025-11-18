@@ -17,7 +17,7 @@ export default function PricingSection() {
             </p>
 
             <div className="mb-4 flex items-baseline gap-2">
-              <p className="text-3xl font-bold text-brown-900">¥25,000</p>
+              <p className="text-3xl font-bold text-brown-900">¥50,000</p>
               <p className="text-sm text-brown-500">/ 月（税込）</p>
             </div>
 
@@ -43,7 +43,7 @@ export default function PricingSection() {
             </p>
 
             <div className="mb-4 flex items-baseline gap-2">
-              <p className="text-3xl font-bold text-brown-900">¥12,500</p>
+              <p className="text-3xl font-bold text-brown-900">¥25,000</p>
               <p className="text-sm text-brown-500">/ 月（税込）</p>
             </div>
 
